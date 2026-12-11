@@ -1,6 +1,5 @@
 import React, { useRef } from "react";
 import { connect } from "react-redux";
-import { injectIntl } from "react-intl";
 import { Button, IconButton } from "@mui/material";
 import {
   GetIconComponent,
@@ -9,6 +8,7 @@ import {
   formatMessageWithValues,
   withModulesManager,
   withTooltip,
+  injectIntl,
 } from "@openimis/fe-core";
 import { fetchAccounts } from "../actions";
 import { DEFAULT_PAGE_SIZE, ROWS_PER_PAGE_OPTIONS } from "../constants";

@@ -1,7 +1,6 @@
 import React from "react";
 import { Alert, Button, Chip, Stack, Typography } from "@mui/material";
-import { injectIntl } from "react-intl";
-import { formatMessage } from "@openimis/fe-core";
+import { formatMessage, injectIntl } from "@openimis/fe-core";
 import { EXPORT_JOB_STATUS } from "../constants";
 
 const ExportJobStatus = ({ intl, job, status, provisional, downloadUrl, failureMessage }) => {

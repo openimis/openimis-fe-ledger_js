@@ -1,9 +1,8 @@
 import React, { useEffect } from "react";
-import { injectIntl } from "react-intl";
 import { connect } from "react-redux";
 import { Alert } from "@mui/material";
 import { styled } from "@mui/material/styles";
-import { Helmet, withModulesManager, formatMessage, clearCurrentPaginationPage } from "@openimis/fe-core";
+import { Helmet, withModulesManager, formatMessage, clearCurrentPaginationPage, injectIntl } from "@openimis/fe-core";
 import { hasLedgerReportingRight } from "../utils/permissions";
 import { MODULE_NAME } from "../constants";
 import LedgerEntrySearcher from "../components/LedgerEntrySearcher";

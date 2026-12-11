@@ -1,8 +1,7 @@
 import React from "react";
-import { injectIntl } from "react-intl";
 import { Grid, MenuItem, TextField } from "@mui/material";
 import { styled } from "@mui/material/styles";
-import { ControlledField, GRID_RESPONSIVE_STANDARD, TextInput, formatMessage } from "@openimis/fe-core";
+import { ControlledField, GRID_RESPONSIVE_STANDARD, TextInput, formatMessage, injectIntl } from "@openimis/fe-core";
 import AccountTypePicker from "../pickers/AccountTypePicker";
 import { graphqlString } from "../utils/graphqlLiteral";
 

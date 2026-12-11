@@ -1,7 +1,6 @@
 import React from "react";
 import { Alert, Button, Dialog, DialogActions, DialogContent, DialogTitle } from "@mui/material";
-import { injectIntl } from "react-intl";
-import { formatMessage } from "@openimis/fe-core";
+import { formatMessage, injectIntl } from "@openimis/fe-core";
 
 const ForwardOnlyModeWarningDialog = ({ intl, open, onCancel, onConfirm, submitting = false }) => (
   <Dialog open={open} onClose={submitting ? undefined : onCancel} aria-labelledby="ledger-forward-only-warning-title">

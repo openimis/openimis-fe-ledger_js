@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from "react";
-import { injectIntl } from "react-intl";
 import { connect } from "react-redux";
 import { bindActionCreators } from "redux";
 import { Alert, Button, Grid, Typography } from "@mui/material";
@@ -11,6 +10,7 @@ import {
   formatMessageWithValues,
   journalize,
   withModulesManager,
+  injectIntl,
 } from "@openimis/fe-core";
 import { DEFAULT_PAGE_SIZE, MANUAL_REVIEW_STATUS, ROWS_PER_PAGE_OPTIONS } from "../constants";
 import { hasLedgerAdminRight } from "../utils/permissions";

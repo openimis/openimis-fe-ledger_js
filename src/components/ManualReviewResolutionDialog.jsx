@@ -1,5 +1,4 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { injectIntl } from "react-intl";
 import {
   Alert,
   Box,
@@ -15,7 +14,7 @@ import {
   TextField,
   Typography,
 } from "@mui/material";
-import { formatMessage } from "@openimis/fe-core";
+import { formatMessage, injectIntl } from "@openimis/fe-core";
 import { MANUAL_REVIEW_STATUS } from "../constants";
 import { filterCorrectingEntryCandidates } from "../utils/correctingEntryCandidates";
 import { getManualReviewOriginalEntryDisplay } from "../utils/manualReviewDisplay";

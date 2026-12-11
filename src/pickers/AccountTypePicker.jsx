@@ -1,7 +1,6 @@
 import React, { useMemo, useState } from "react";
-import { injectIntl } from "react-intl";
 import { Autocomplete, TextField } from "@mui/material";
-import { formatMessage } from "@openimis/fe-core";
+import { formatMessage, injectIntl } from "@openimis/fe-core";
 import { ACCOUNT_TYPE } from "../constants";
 
 const ANY_OPTION = "__any__";

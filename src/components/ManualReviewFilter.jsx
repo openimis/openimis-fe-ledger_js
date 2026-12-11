@@ -1,8 +1,7 @@
 import React from "react";
-import { injectIntl } from "react-intl";
 import { Grid, MenuItem, Select } from "@mui/material";
 import { styled } from "@mui/material/styles";
-import { GRID_RESPONSIVE_STANDARD, formatMessage, withModulesManager } from "@openimis/fe-core";
+import { GRID_RESPONSIVE_STANDARD, formatMessage, withModulesManager, injectIntl } from "@openimis/fe-core";
 import { MANUAL_REVIEW_STATUS } from "../constants";
 
 const StyledManualReviewFilter = styled("section")(({ theme }) => ({

@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from "react";
+import { useIntl } from "react-intl";
 import { vi } from "vitest";
 
 export const decodeId = (id) => (typeof id === "string" && id.startsWith("enc:") ? id.slice(4) : id);
@@ -33,6 +34,13 @@ export const formatMutation = vi.fn((name, gqlArgs, label) => ({
 
 export const withModulesManager = (Component) => (props) =>
   <Component {...props} modulesManager={{ getConf: () => null }} />;
+
+// Mirrors fe-core's injectIntl (src/helpers/i18n.jsx), which replaces the one removed in react-intl 10.
+export const injectIntl = (Component) => {
+  const WithIntl = (props) => <Component {...props} intl={useIntl()} />;
+  WithIntl.WrappedComponent = Component;
+  return WithIntl;
+};
 
 export const withHistory = (Component) => (props) => <Component {...props} history={{ push: vi.fn() }} />;
 

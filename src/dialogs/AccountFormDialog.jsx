@@ -14,8 +14,7 @@ import {
   TextField,
 } from "@mui/material";
 import { styled } from "@mui/material/styles";
-import { injectIntl } from "react-intl";
-import { GetIconComponent, formatMessage } from "@openimis/fe-core";
+import { GetIconComponent, formatMessage, injectIntl } from "@openimis/fe-core";
 import { mutationMessage } from "../utils/mutationMessages";
 import AccountPicker from "../pickers/AccountPicker";
 import AccountTypePicker from "../pickers/AccountTypePicker";

@@ -1,5 +1,4 @@
 import React, { useEffect, useRef } from "react";
-import { injectIntl } from "react-intl";
 import { connect } from "react-redux";
 import { bindActionCreators } from "redux";
 import { Alert, Box, Grid, Paper, Typography } from "@mui/material";
@@ -11,6 +10,7 @@ import {
   formatMessage,
   formatMessageWithValues,
   withModulesManager,
+  injectIntl,
 } from "@openimis/fe-core";
 import PartyLedgerFilter from "../components/PartyLedgerFilter";
 import { DEFAULT_PAGE_SIZE, ROWS_PER_PAGE_OPTIONS } from "../constants";

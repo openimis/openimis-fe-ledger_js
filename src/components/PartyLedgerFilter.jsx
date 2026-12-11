@@ -1,8 +1,7 @@
 import React from "react";
-import { injectIntl } from "react-intl";
 import { Grid } from "@mui/material";
 import { styled } from "@mui/material/styles";
-import { GRID_RESPONSIVE_STANDARD, withModulesManager } from "@openimis/fe-core";
+import { GRID_RESPONSIVE_STANDARD, withModulesManager, injectIntl } from "@openimis/fe-core";
 import PartyPicker from "../pickers/PartyPicker";
 import AccountingPeriodPicker from "../pickers/AccountingPeriodPicker";
 

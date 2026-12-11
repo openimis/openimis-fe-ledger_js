@@ -1,7 +1,6 @@
 import React from "react";
-import { injectIntl } from "react-intl";
 import { Chip } from "@mui/material";
-import { formatMessage } from "@openimis/fe-core";
+import { formatMessage, injectIntl } from "@openimis/fe-core";
 import { ACCOUNTING_PERIOD_STATUS } from "../constants";
 
 const STATUS_COLOR = {

@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from "react";
-import { injectIntl } from "react-intl";
 import { connect } from "react-redux";
 import {
   Alert,
@@ -26,6 +25,7 @@ import {
   withModulesManager,
   formatMessage,
   formatMessageWithValues,
+  injectIntl,
 } from "@openimis/fe-core";
 import AccountingPeriodStatusBadge from "../components/AccountingPeriodStatusBadge";
 import { availableActionsForPeriod } from "../utils/periodActions";

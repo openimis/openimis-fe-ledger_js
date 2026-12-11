@@ -1,5 +1,4 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { injectIntl } from "react-intl";
 import { connect } from "react-redux";
 import { Alert, Grid } from "@mui/material";
 import { styled } from "@mui/material/styles";
@@ -10,6 +9,7 @@ import {
   formatMessageWithValues,
   journalize,
   withModulesManager,
+  injectIntl,
 } from "@openimis/fe-core";
 import AccountFormDialog from "../dialogs/AccountFormDialog";
 import AccountsSearcher from "../components/AccountsSearcher";
