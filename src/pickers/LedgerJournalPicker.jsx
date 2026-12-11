@@ -1,9 +1,8 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { injectIntl } from "react-intl";
 import { connect } from "react-redux";
 import { bindActionCreators } from "redux";
 import { Autocomplete, TextField } from "@mui/material";
-import { formatMessage } from "@openimis/fe-core";
+import { formatMessage, injectIntl } from "@openimis/fe-core";
 import { fetchJournals } from "../actions";
 
 /* Journal picker backed by the `journals` reference query (object { name, code, type }).

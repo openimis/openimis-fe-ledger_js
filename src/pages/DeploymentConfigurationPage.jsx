@@ -1,7 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Alert, Autocomplete, Box, Button, Divider, Grid, MenuItem, Paper, TextField, Typography } from "@mui/material";
 import { styled } from "@mui/material/styles";
-import { injectIntl } from "react-intl";
 import { connect } from "react-redux";
 import {
   GRID_RESPONSIVE_STANDARD,
@@ -9,6 +8,7 @@ import {
   journalize,
   withModulesManager,
   formatMessage,
+  injectIntl,
 } from "@openimis/fe-core";
 import ForwardOnlyModeWarningDialog from "../components/ForwardOnlyModeWarningDialog";
 import AccountPicker from "../pickers/AccountPicker";

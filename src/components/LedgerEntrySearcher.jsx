@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
 import { connect } from "react-redux";
-import { injectIntl } from "react-intl";
 import { Chip } from "@mui/material";
 import { styled } from "@mui/material/styles";
 import {
@@ -13,6 +12,7 @@ import {
   historyPush,
   withHistory,
   withModulesManager,
+  injectIntl,
 } from "@openimis/fe-core";
 import { fetchAccountingPeriods, fetchLedgerEntries } from "../actions";
 import { DEFAULT_PAGE_SIZE, ROWS_PER_PAGE_OPTIONS } from "../constants";

@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-import { injectIntl } from "react-intl";
 import { connect } from "react-redux";
 import {
   Alert,
@@ -23,6 +22,7 @@ import {
   formatMessageWithValues,
   formatAmount,
   decodeId,
+  injectIntl,
 } from "@openimis/fe-core";
 import FunderPicker from "../pickers/FunderPicker";
 import AccountingPeriodPicker from "../pickers/AccountingPeriodPicker";

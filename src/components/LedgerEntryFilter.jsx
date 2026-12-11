@@ -1,8 +1,7 @@
 import React from "react";
-import { injectIntl } from "react-intl";
 import { Grid } from "@mui/material";
 import { styled } from "@mui/material/styles";
-import { ControlledField, GRID_RESPONSIVE_STANDARD } from "@openimis/fe-core";
+import { ControlledField, GRID_RESPONSIVE_STANDARD, injectIntl } from "@openimis/fe-core";
 import AccountingPeriodPicker from "../pickers/AccountingPeriodPicker";
 import { graphqlString } from "../utils/graphqlLiteral";
 import { sourceEventTypeEnumName } from "../utils/sourceEventType";
